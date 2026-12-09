@@ -27,12 +27,10 @@ In eight weeks you build an online grocery shop, from your first commit to a liv
 - **A pull request for every change.** The handbook gives you each change as a task, with its branch.
 - **Checked automatically.** A grader checks every pull request: your change must work, and everything before it must still work.
 
-## Our repos
+## Start here
 
-- **[engineering-handbook](https://github.com/gradsfoundry/engineering-handbook)**: the handbook you work from. Start here.
-- **[grader](https://github.com/gradsfoundry/grader)**: checks every pull request in your repo.
-- **[website](https://github.com/gradsfoundry/website)**: the site at gradsfoundry.io.
+**[The engineering handbook](https://github.com/gradsfoundry/engineering-handbook)**: everything you work from, week by week.
 
 ## Questions and feedback
 
-Stuck, found a mistake, or have an idea? Open an issue on the [handbook](https://github.com/gradsfoundry/engineering-handbook/issues), or email [admin.gradsfoundry@gmail.com](mailto:admin.gradsfoundry@gmail.com).
+Stuck, found a mistake, or have an idea? Email [admin.gradsfoundry@gmail.com](mailto:admin.gradsfoundry@gmail.com).
